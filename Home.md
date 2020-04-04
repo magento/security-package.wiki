@@ -1,5 +1,7 @@
 The main goal of this project and [security-package](https://github.com/magento/security-package) repository is collect in one place functionality that improves security in Magento.
 At this moment the project contains next functional modules:
+ 
+
 
 ### Google reCAPTCHA 
 
