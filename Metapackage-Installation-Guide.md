@@ -39,7 +39,7 @@ To provide the ability to develop the project locally we introduced a developmen
 5.  Finally, install the `security-package` metapackage:
 
     ```bash
-    composer require composer require magento/security-package
+    composer require magento/security-package
     ```
 
 At this point, all of the `security-package` modules are symlinked inside the `vendor` directory, which allows both running a Magento installation with additional modules as well as doing development using the standard git workflow.
